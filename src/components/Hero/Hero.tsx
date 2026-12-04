@@ -177,7 +177,7 @@ export function Hero() {
               className="mt-6 max-w-xl text-base leading-relaxed text-cocoa-700 sm:text-lg"
             >
               Experience handcrafted Belgian couverture cakes, crackle-top fudge brownies, and
-              sculpted entremets baked fresh every dawn in our Bandra atelier.
+              sculpted entremets baked fresh every dawn in our Chennai atelier.
             </motion.p>
 
             <motion.div

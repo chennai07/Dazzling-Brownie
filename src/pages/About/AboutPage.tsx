@@ -88,7 +88,7 @@ export function AboutPage() {
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <Reveal className="lg:col-span-6">
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-caramel-600">
-                Est. 2019 · Bandra West, Mumbai
+                Est. 2019 · Old Pallavaram, Chennai
               </p>
               <h1 className="mt-3 font-serif text-4xl font-semibold leading-tight text-cocoa-900 sm:text-5xl">
                 Born From Midnight Cocoa Trials &amp; Warm Brass Kettles.

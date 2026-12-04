@@ -132,7 +132,7 @@ export function HomePage() {
                 </ParallaxFrame>
                 <div className="absolute bottom-5 left-5 rounded-2xl border border-cream-200/20 bg-cocoa-950/85 px-5 py-3 backdrop-blur-md">
                   <p className="text-[11px] uppercase tracking-[0.2em] text-caramel-400">
-                    Bandra Atelier · Est. 2019
+                    Chennai Atelier · Est. 2019
                   </p>
                   <p className="mt-0.5 font-serif text-lg text-cream-50">
                     Hand-tempered every morning
@@ -150,7 +150,7 @@ export function HomePage() {
               </h2>
               <p className="mt-5 text-base leading-relaxed text-cocoa-200">
                 Dazzling Brownie began with a singular obsession: crafting chocolate desserts that
-                balance profound cacao depth with feather-light textures. Inside our Bandra
+                balance profound cacao depth with feather-light textures. Inside our Old Pallavaram
                 patisserie kitchen, copper kettles simmer burnt-butter caramel alongside freshly
                 pulled Chikmagalur espresso and roasted Piedmont hazelnuts.
               </p>

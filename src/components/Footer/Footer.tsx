@@ -122,12 +122,12 @@ export function Footer() {
             <ul className="mt-4 space-y-3.5 text-sm text-cocoa-200/85">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-caramel-400" />
-                <span>14 Pali Hill Road, Bandra West, Mumbai 400050</span>
+                <span>Thirumurugan Nagar Second Street, Old Pallavaram, Chennai 600117</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-caramel-400" />
-                <a href="tel:+919820144780" className="transition hover:text-caramel-400">
-                  +91 98201 44780
+                <a href="tel:+919940594742" className="transition hover:text-caramel-400">
+                  +91 99405 94742
                 </a>
               </li>
               <li className="flex items-start gap-2.5">

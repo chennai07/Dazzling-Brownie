@@ -36,7 +36,7 @@ const INITIAL_VALUES: FormValues = {
 export function ContactPage() {
   useDocumentTitle(
     'Contact & Bespoke Orders | Dazzling Brownie',
-    'Reach our Bandra West patisserie atelier for custom celebration cakes, corporate brownie hampers, or tasting appointments.'
+    'Reach our Old Pallavaram, Chennai patisserie atelier for custom celebration cakes, corporate brownie hampers, or tasting appointments.'
   );
 
   const { showToast } = useToast();
@@ -89,7 +89,7 @@ export function ContactPage() {
     showToast({
       type: 'success',
       title: 'Enquiry Received!',
-      description: 'Our Bandra patisserie concierge will reply within 2 business hours.',
+      description: 'Our Chennai patisserie concierge will reply within 2 business hours.',
     });
   };
 
@@ -132,7 +132,7 @@ export function ContactPage() {
                     <div>
                       <p className="font-semibold text-cocoa-900">Address</p>
                       <p className="mt-0.5 leading-relaxed">
-                        14 Pali Hill Road, Near Zigzag Junction, Bandra West, Mumbai 400050
+                        Thirumurugan Nagar Second Street, Old Pallavaram, Chennai 600117
                       </p>
                     </div>
                   </li>
@@ -143,10 +143,10 @@ export function ContactPage() {
                     <div>
                       <p className="font-semibold text-cocoa-900">Concierge Desk</p>
                       <a
-                        href="tel:+919820144780"
+                        href="tel:+919940594742"
                         className="mt-0.5 block hover:text-caramel-700"
                       >
-                        +91 98201 44780
+                        +91 99405 94742
                       </a>
                     </div>
                   </li>
@@ -209,14 +209,14 @@ export function ContactPage() {
                   Visit Us In Person
                 </p>
                 <h3 className="mt-2 font-serif text-2xl font-semibold text-cream-50">
-                  Bandra West Tasting Salon
+                  Old Pallavaram Tasting Salon
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-cocoa-200">
-                  Drop by for warm espresso pairings, chilled takeaway brownies, and private wedding
-                  cake tasting consultations. Valet parking available outside Pali Hill Arcade.
+                  Drop by our Thirumurugan Nagar atelier for warm espresso pairings, chilled takeaway
+                  brownies, and private wedding cake tasting consultations.
                 </p>
                 <a
-                  href="https://maps.google.com/?q=Pali+Hill+Bandra+West+Mumbai"
+                  href="https://maps.google.com/?q=Thirumurugan+Nagar+Second+Street+Old+Pallavaram+Chennai+600117"
                   target="_blank"
                   rel="noreferrer"
                   className="mt-5 inline-flex items-center gap-2 rounded-full bg-caramel-500 px-5 py-2.5 text-xs font-semibold text-cocoa-950 transition hover:bg-caramel-400"
@@ -325,7 +325,7 @@ export function ContactPage() {
                         type="tel"
                         value={values.phone}
                         onChange={(e) => handleChange('phone', e.target.value)}
-                        placeholder="+91 98201 44780"
+                        placeholder="+91 99405 94742"
                         aria-invalid={Boolean(errors.phone)}
                         className={`mt-2 h-12 w-full rounded-2xl border bg-cream-100 px-4 text-sm text-cocoa-900 placeholder:text-cocoa-400 focus:outline-none ${
                           errors.phone
